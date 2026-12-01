@@ -200,3 +200,9 @@ Screenshots are intended to be sanitized before public release to protect tenant
 Keith Moore
 
 Former Information Security Engineer and Assistant Vice President at Bank of America with professional experience in enterprise identity and access management, information security controls, operational risk, and technology project management.
+
+## IAM Architecture and Identity Lifecycle
+
+The architecture documentation illustrates the logical design of the Microsoft Entra ID environment, including identity administration, privileged role management, enterprise application access controls, audit monitoring, and access revocation.
+
+[View IAM Architecture and Identity Lifecycle Diagrams](diagrams/iam-architecture.md)
